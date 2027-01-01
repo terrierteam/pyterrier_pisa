@@ -2,5 +2,5 @@ nltk
 pytest
 pytest-subtests
 pytest-cov
-pytest-json-report
+pytest-ctrf-report>=0.1.4
 ruff<0.16
